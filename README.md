@@ -1,6 +1,6 @@
 ## Welcome to My GitHub Profile! 👋
 
-Hi, I’m Yikun, a PhD candidate in Statistics at the University of Washington, Seattle.
+Hi, I’m Yikun, and I received my PhD degree in Statistics at the University of Washington, Seattle.
 
 I’m interested in nonparametric statistics, optimization on manifolds, high-dimensional statistics, and causal inference, with specific focuses on:
   - **Kernel smoothing** and **mode clustering** with directional data;

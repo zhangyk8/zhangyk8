@@ -1,6 +1,6 @@
 ## Welcome to My GitHub Profile! 👋
 
-Hi, I’m Yikun, and I received my PhD degree in Statistics at the University of Washington, Seattle.
+Hi, I’m Yikun, and I a postdoctoral scholar at the Department of Statistics, University of Chicago and [SkAI Institute](https://skai-institute.org/).
 
 I’m interested in nonparametric statistics, optimization on manifolds, high-dimensional statistics, and causal inference, with specific focuses on:
   - **Kernel smoothing** and **mode clustering** with directional data;
